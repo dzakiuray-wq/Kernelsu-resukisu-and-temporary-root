@@ -1,0 +1,1 @@
+# Kernelsu-resukisu-and-temporary-root
